@@ -1,0 +1,116 @@
+/* Genel ayarlar */
+body {
+    font-family: Verdana, Arial, sans-serif;
+    color: #36333c;
+}
+
+/* Menü */
+.menu {
+    background-color: #3d0f82;
+}
+
+.menu .nav-link {
+    color: white !important;
+}
+
+.menu .nav-link:hover {
+    color: #edd818 !important;
+}
+
+/* Slider */
+.slayt-resim {
+    height: 480px;
+    object-fit: cover;
+}
+
+.carousel-caption h2,
+.carousel-caption p {
+    color: white;
+}
+
+/* Sayfa başlığı */
+.sayfa-baslik {
+    background-color: #3d0f82;
+    border-top: 1px solid #edd818;
+    padding: 50px 15px;
+    text-align: center;
+}
+
+.sayfa-baslik h1 {
+    color: white;
+}
+
+.bolum {
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+/* Butonlar */
+.btn-mor {
+    background-color: #3d0f82;
+    color: white;
+}
+
+.btn-mor:hover {
+    background-color: #2a0a5a;
+    color: white;
+}
+
+.btn-sari {
+    background-color: #edd818;
+    color: black;
+}
+
+/* Kartlar: üzerine gelince hafif yukarı kalkar */
+.kart {
+    transition: transform 0.3s;
+}
+
+.kart:hover {
+    transform: translateY(-5px);
+}
+
+.kart-resim {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* İletişim */
+.harita {
+    width: 100%;
+    height: 350px;
+    border: 0;
+}
+
+/* İstatistik kutuları */
+.sayi-kutu {
+    border: 2px solid #3d0f82;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.sayi {
+    font-size: 32px;
+    font-weight: bold;
+    color: #3d0f82;
+}
+
+/* Alt bilgi */
+.alt-bilgi {
+    background-color: #1c1e22;
+    color: #dddddd;
+    padding: 30px 0 10px;
+    margin-top: 30px;
+}
+
+.alt-bilgi h5,
+.alt-bilgi a {
+    color: #edd818;
+}
+
+/* Telefon ekranı */
+@media (max-width: 576px) {
+    .slayt-resim {
+        height: 320px;
+    }
+}

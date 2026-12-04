@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Duyuru Yönetimi - Yönetim Paneli</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/stil.css">
+</head>
+<body>
+    <nav class="navbar navbar-dark menu">
+        <span class="navbar-brand">Yönetim Paneli</span>
+        <a class="btn btn-sari btn-sm" href="../index.html">Siteye Dön</a>
+    </nav>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-3 col-lg-2 pt-3">
+                <div class="list-group">
+                    <a class="list-group-item list-group-item-action" href="index.html">Panel</a>
+                    <a class="list-group-item list-group-item-action" href="duyuru.html">Duyurular</a>
+                    <a class="list-group-item list-group-item-action" href="tur.html">Turlar</a>
+                    <a class="list-group-item list-group-item-action" href="birim.html">Birimler</a>
+                    <a class="list-group-item list-group-item-action" href="sayfa.html">Sayfa İçerikleri</a>
+                    <a class="list-group-item list-group-item-action" href="istatistik.html">İstatistikler</a>
+                </div>
+            </div>
+            <main class="col-md-9 col-lg-10 py-3">
+                <h2>Duyuru Yönetimi</h2>
+                <form id="duyuruFormu">
+                    <div class="form-group"><label for="baslik">Başlık</label><input type="text" class="form-control" id="baslik" required></div>
+                    <div class="form-group"><label for="tarih">Tarih</label><input type="date" class="form-control" id="tarih" required></div>
+                    <div class="form-group"><label for="icerik">İçerik</label><textarea class="form-control" id="icerik" rows="4" required></textarea></div>
+                    <div class="form-group"><label for="resim">Resim</label><input type="file" class="form-control-file" id="resim" accept="image/*"></div>
+                    <div class="form-group"><label for="pdf">PDF dosyası</label><input type="file" class="form-control-file" id="pdf" accept=".pdf"></div>
+                    <div class="form-group"><label for="word">Word belgesi</label><input type="file" class="form-control-file" id="word" accept=".doc,.docx"></div>
+                    <p class="text-muted">Not: Sunucu olmadığı için sadece dosyanın adı kaydedilir. Seçtiğiniz dosyayı "dosyalar" klasörüne de kopyalayın.</p>
+                    <button type="submit" class="btn btn-mor">Duyuru Ekle</button>
+                </form>
+                <h4 class="mt-4">Eklediğiniz Duyurular</h4>
+                <ul class="list-group" id="eklenenListesi"></ul>
+            </main>
+        </div>
+    </div>
+    <script src="duyuru-admin.js"></script>
+</body>
+</html>

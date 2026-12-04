@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ana Sayfa - Travelair Tur</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+
+    <!-- Menü (tüm sayfalarda aynı) -->
+    <nav class="navbar navbar-expand-xl navbar-dark menu">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Travelair Tur</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#anaMenu" aria-label="Menüyü aç">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="anaMenu">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="hakkimizda.html">Hakkımızda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="misyon-vizyon.html">Misyon-Vizyon</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">Turlarımız</a>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item" href="turlar.html">Tüm Turlar</a>
+                            <a class="dropdown-item" href="tur-singapur.html">Singapur Turu</a>
+                            <a class="dropdown-item" href="tur-vietnam.html">Vietnam Turu</a>
+                            <a class="dropdown-item" href="tur-avrupa.html">Avrupa Turu</a>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">Birimlerimiz</a>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item" href="birimler.html">Tüm Birimler</a>
+                            <a class="dropdown-item" href="birim-satis.html">Satış ve Rezervasyon</a>
+                            <a class="dropdown-item" href="birim-vize.html">Vize Danışmanlığı</a>
+                            <a class="dropdown-item" href="birim-musteri.html">Müşteri İlişkileri</a>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="duyurular.html">Duyurular</a></li>
+                    <li class="nav-item"><a class="nav-link" href="istatistikler.html">Sayılarla Biz</a></li>
+                    <li class="nav-item"><a class="nav-link" href="iletisim.html">İletişim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admin/index.html">Yönetim</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Slider: 4 saniyede bir otomatik değişir -->
+    <div id="turSlider" class="carousel slide" data-ride="carousel" data-interval="4000">
+        <ol class="carousel-indicators">
+            <li data-target="#turSlider" data-slide-to="0" class="active"></li>
+            <li data-target="#turSlider" data-slide-to="1"></li>
+            <li data-target="#turSlider" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <a href="tur-singapur.html">
+                    <img src="images/slider_2.jpg" class="d-block w-100 slayt-resim" alt="Singapur Turu">
+                    <div class="carousel-caption">
+                        <h2>Singapur Turu</h2>
+                        <p>Modern şehrin ışıklarını keşfedin.</p>
+                        <span class="btn btn-sari">Detayları Gör</span>
+                    </div>
+                </a>
+            </div>
+            <div class="carousel-item ">
+                <a href="tur-vietnam.html">
+                    <img src="images/slider_1.jpg" class="d-block w-100 slayt-resim" alt="Vietnam Turu">
+                    <div class="carousel-caption">
+                        <h2>Vietnam Turu</h2>
+                        <p>Doğa ve kültür bir arada.</p>
+                        <span class="btn btn-sari">Detayları Gör</span>
+                    </div>
+                </a>
+            </div>
+            <div class="carousel-item ">
+                <a href="tur-avrupa.html">
+                    <img src="images/slider_3.jpg" class="d-block w-100 slayt-resim" alt="Avrupa Turu">
+                    <div class="carousel-caption">
+                        <h2>Avrupa Turu</h2>
+                        <p>Bir seyahatte birçok şehir.</p>
+                        <span class="btn btn-sari">Detayları Gör</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#turSlider" data-slide="prev"><span class="carousel-control-prev-icon"></span><span class="sr-only">Önceki</span></a>
+        <a class="carousel-control-next" href="#turSlider" data-slide="next"><span class="carousel-control-next-icon"></span><span class="sr-only">Sonraki</span></a>
+    </div>
+
+    <div class="container bolum">
+        <h2 class="text-center mb-4">Popüler Turlar</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card kart h-100">
+                    <img src="images/destination_1.jpg" class="card-img-top kart-resim" alt="Singapur Turu">
+                    <div class="card-body">
+                        <h5 class="card-title">Singapur Turu</h5>
+                        <p class="card-text">3 Gece 4 Gün<br><strong>35.000 TL</strong></p>
+                        <a href="tur-singapur.html" class="btn btn-mor">İncele</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card kart h-100">
+                    <img src="images/destination_3.jpg" class="card-img-top kart-resim" alt="Vietnam Turu">
+                    <div class="card-body">
+                        <h5 class="card-title">Vietnam Turu</h5>
+                        <p class="card-text">5 Gece 6 Gün<br><strong>42.000 TL</strong></p>
+                        <a href="tur-vietnam.html" class="btn btn-mor">İncele</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card kart h-100">
+                    <img src="images/tour_img_1.jpg" class="card-img-top kart-resim" alt="Avrupa Turu">
+                    <div class="card-body">
+                        <h5 class="card-title">Avrupa Turu</h5>
+                        <p class="card-text">7 Gece 8 Gün<br><strong>55.000 TL</strong></p>
+                        <a href="tur-avrupa.html" class="btn btn-mor">İncele</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container bolum">
+        <h2 class="text-center mb-4">Duyurular ve Kampanyalar</h2>
+        <div class="list-group" id="duyuruListesi" data-adet="5"></div>
+        <div class="text-center mt-3">
+            <a href="duyurular.html" class="btn btn-mor">Daha Fazla</a>
+        </div>
+    </div>
+
+    <!-- Duyuru detayının açıldığı pencere (modal) -->
+    <div class="modal fade" id="duyuruModal" tabindex="-1" role="dialog" aria-labelledby="modalBaslik">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalBaslik"></h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <p class="text-muted" id="modalTarih"></p>
+                    <div id="modalResim"></div>
+                    <p id="modalIcerik"></p>
+                    <div id="modalDosyalar"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alt bilgi (tüm sayfalarda aynı) -->
+    <footer class="alt-bilgi">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Travelair Tur</h5>
+                    <p>2015 yılından beri yurt dışı turları düzenleyen bir seyahat acentasıyız.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>İletişim</h5>
+                    <p>Umuttepe Mah. Örnek Sok. No: 1 İzmit / Kocaeli<br>
+                    Telefon: <a href="tel:+902620000000">0262 000 00 00</a><br>
+                    E-posta: <a href="mailto:info@travelair.com">info@travelair.com</a></p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Sosyal Medya</h5>
+                    <p><a href="https://www.instagram.com" target="_blank">Instagram</a> |
+                    <a href="https://www.facebook.com" target="_blank">Facebook</a> |
+                    <a href="https://x.com" target="_blank">X</a></p>
+                    <p>Tasarım: Engin Kerem Akyüz - 241307091<br>
+                    Şablon: TravelAir (EaseTemplate, CC BY 3.0)</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/duyuru-verileri.js"></script>
+    <script src="js/duyurular.js"></script>
+</body>
+</html>
